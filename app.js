@@ -19,7 +19,7 @@ const FIGURES = [
     rating: 4.9,
     reviews: 121,
     year: 2026,
-    image: 'assets/thunder-warrior.jpg',
+    image: 'assets thunder-warrior.jpg',
     alt: '1/6 scale armored thunder warrior action figure with crimson cape raising electric warhammer',
     description:
       'Features weathered gunmetal scale sleeves, a deeply saturated crimson cape with hidden posing wire, and a die-cast forged warhammer surrounded by translucent crackling lightning arcs.',
@@ -48,7 +48,7 @@ const FIGURES = [
     rating: 4.8,
     reviews: 263,
     year: 2026,
-    image: 'assets/web-acrobat.jpg',
+    image: 'assets web-acrobat.jpg',
     alt: '1/12 scale red and blue web-slinging superhero action figure in crouching rooftop pose',
     description:
       'Built for extreme aerial acrobatics with double-ball diaphragm joints, butterfly shoulders, and toe hinges. Includes crisp raised webbing and swappable expressive eye lenses for comic-accurate wall-crawling setups.',
@@ -77,7 +77,7 @@ const FIGURES = [
     rating: 4.8,
     reviews: 207,
     year: 2026,
-    image: 'assets/claw-mutant.jpg',
+    image: 'assets claw-mutant.jpg',
     alt: '1/12 scale yellow and black mutant action figure crouching with triple steel claws extended',
     description:
       'A fierce modern homage to the classic yellow-and-black cowl silhouette, engineered with deep crunch articulation for hunched predator poses and gleaming triple stainless-steel claws that never warp on the shelf.',
@@ -106,7 +106,7 @@ const FIGURES = [
     rating: 4.9,
     reviews: 184,
     year: 2025,
-    image: 'assets/iron-armor.jpg',
+    image: 'assets iron-armor.jpg',
     alt: '1/6 scale crimson and gold armored action figure with glowing chest reactor on dark hexagonal pedestal',
     description:
       'Engineered with weighted die-cast chest and leg plates, high-gloss metallic crimson paintwork, and LED-lit arc reactor and repulsor palms. Articulated air-flaps and nano-shield mount points bring centerpiece presence to any glass cabinet.',
@@ -135,7 +135,7 @@ const FIGURES = [
     rating: 4.9,
     reviews: 149,
     year: 2025,
-    image: 'assets/shield-captain.jpg',
+    image: 'assets shield-captain.jpg',
     alt: '1/6 scale tactical navy soldier action figure holding weathered concentric metallic shield',
     description:
       'Combines finely tailored navy scale-weave suit panels with real-stitched leather utility belts and a brushed die-cast concentric shield featuring magnetic forearm straps and subtle battle-scuff detailing.',
